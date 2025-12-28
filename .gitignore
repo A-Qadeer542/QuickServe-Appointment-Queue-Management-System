@@ -1,0 +1,12 @@
+backend/QuickServe.Api/bin/
+backend/QuickServe.Api/obj/
+backend/QuickServe.Api/quickserve.db
+backend/QuickServe.Api/QuickServe.Api.csproj.user
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+.DS_Store
+Thumbs.db
+
