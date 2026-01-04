@@ -38,6 +38,19 @@ SQLite is bundled with the .NET provider; no separate install is required.
    npm run dev
 2. App runs on http://localhost:5173
 
+## UI previews
+Today’s Appointments
+![Today’s Appointments](frontend/public/screens/TodayAppointment.png)
+
+All Appointments
+![All Appointments](frontend/public/screens/AllAppointment.png)
+
+Create Service
+![Create Service](frontend/public/screens/CreateService.png)
+
+Book Appointment
+![Book Appointment](frontend/public/screens/BookAppointment.png)
+
 ## API overview
 Base URL: http://localhost:5000/api
 Services: GET /services, GET /services/{id}, POST /services, PUT /services/{id}, DELETE /services/{id}
